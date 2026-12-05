@@ -1,0 +1,24 @@
+name: Close outside pull requests
+
+# This is a showcase repository. Pull requests from anyone other than the
+# owner are closed with a friendly note. The workflow never checks out or
+# runs code from the pull request.
+
+on:
+  pull_request_target:
+    types: [opened, reopened]
+
+permissions:
+  pull-requests: write
+
+jobs:
+  close:
+    if: github.event.pull_request.user.login != github.repository_owner
+    runs-on: ubuntu-latest
+    steps:
+      - name: Close with a note
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PR: ${{ github.event.pull_request.number }}
+        run: |
+          gh pr close "$PR" --repo "$GITHUB_REPOSITORY" --comment "Thank you for your interest! This is a showcase repository and does not accept pull requests. Please share ideas and questions in the Discussions tab instead. See CONTRIBUTING.md."

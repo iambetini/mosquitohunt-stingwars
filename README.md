@@ -28,14 +28,14 @@ This is a **showcase repository**. It exists so that players, partners, educator
 
 ## What You'll Find Here
 
-As the project grows, this repository will include:
+This repository includes:
 
 | Area | What it contains |
 |---|---|
-| **Architecture** | System overviews, diagrams and the thinking behind key design decisions |
-| **Devlog** | Dated updates on what we're building and what we've learned |
-| **Showcase** | Curated code excerpts that illustrate how parts of the game work |
-| **Media** | Screenshots, artwork and gameplay clips |
+| [**Architecture**](docs/architecture/README.md) | System overviews, diagrams and the thinking behind key design decisions |
+| [**Devlog**](docs/devlog/) | Dated updates on what we're building and what we've learned |
+| [**Showcase**](showcase/) | Curated code excerpts that illustrate how parts of the game work |
+| [**Media**](media/) | Screenshots, artwork and gameplay clips |
 
 ## Technology at a Glance
 
@@ -50,11 +50,11 @@ Have a question about how something was built, or want to share feedback? Use th
 
 ## Contributions
 
-This repository does not accept contributions. Pull requests from outside the project will be closed. Thank you for understanding, and please use Discussions to share ideas instead.
+This repository does not accept contributions. Pull requests from outside the project will be closed. Thank you for understanding, and please use Discussions to share ideas instead. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Security
 
-If you believe you have found a security issue in the game, please **do not** post it publicly. Report it privately through the **Security** tab of this repository.
+If you believe you have found a security issue in the game, please **do not** post it publicly. Report it privately through the **Security** tab of this repository. See [SECURITY.md](SECURITY.md).
 
 ---
 
